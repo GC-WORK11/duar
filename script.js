@@ -53,6 +53,43 @@
     }
   });
 
+  const railRoom = document.getElementById('rail-room');
+  const roomLabels = {
+    house: 'the house',
+    ent: 'door 01',
+    'working-set': 'door 02',
+    aether: 'door 03',
+    buddy: 'door 04',
+    alive: 'door 05',
+    'sign-flow': 'door 06',
+    more: 'more rooms',
+    writing: 'writing',
+  };
+  if (railRoom && 'IntersectionObserver' in window) {
+    let currentLabel = '';
+    let fadeTimer = 0;
+    const setRailRoom = (label) => {
+      if (label === currentLabel) return;
+      currentLabel = label;
+      railRoom.classList.remove('is-visible');
+      window.clearTimeout(fadeTimer);
+      fadeTimer = window.setTimeout(() => {
+        railRoom.textContent = label;
+        if (label) railRoom.classList.add('is-visible');
+      }, reduced ? 0 : 220);
+    };
+    const roomObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        setRailRoom(roomLabels[entry.target.id] || '');
+      });
+    }, { threshold: 0.28 });
+    Object.keys(roomLabels).forEach((id) => {
+      const section = document.getElementById(id);
+      if (section) roomObserver.observe(section);
+    });
+  }
+
   const revealItems = document.querySelectorAll('[data-reveal]');
   if ('IntersectionObserver' in window && !reduced) {
     const revealObserver = new IntersectionObserver((entries) => {
