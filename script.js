@@ -62,6 +62,7 @@
     buddy: 'door 04',
     alive: 'door 05',
     'sign-flow': 'door 06',
+    arzi: 'door 07',
     more: 'more rooms',
     writing: 'writing',
   };

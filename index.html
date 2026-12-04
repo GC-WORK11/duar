@@ -100,7 +100,7 @@
     <section class="house section-pad" id="house" aria-labelledby="house-title">
       <div class="section-head" data-reveal>
         <p class="kicker">The house</p>
-        <h2 id="house-title">Six doors.<br>Four questions behind each one.</h2>
+        <h2 id="house-title">Seven doors.<br>Four questions behind each one.</h2>
         <p>Open a door. The pictures inside are real captures from live sites. Buddy’s room shows its measured build record. Enter a room to read the story.</p>
       </div>
 
@@ -212,6 +212,24 @@
           <div class="door-meta">
             <h3>Sign-Flow</h3>
             <p>Teach your laptop a hand sign in three tries.</p>
+          </div>
+        </article>
+
+        <article class="door-card" data-door="arzi" data-reveal>
+          <div class="door-stage">
+            <div class="room">
+              <img src="./evidence/arzi-720.webp" alt="Live capture of Arzi: three agent cursors gathered at the gate, holding for the user's yes" width="720" height="500" loading="lazy">
+              <a class="room-enter" href="#arzi">Enter room <span>↓</span></a>
+            </div>
+            <button class="door-slab" type="button" aria-expanded="false" aria-label="Open the Arzi door">
+              <span class="door-number mono">07</span>
+              <span class="door-name">Arzi</span>
+              <span class="door-knob"></span>
+            </button>
+          </div>
+          <div class="door-meta">
+            <h3>Arzi</h3>
+            <p>Say what you need — visible agents fill the government form while you watch.</p>
           </div>
         </article>
       </div>
@@ -364,6 +382,30 @@
           <article><span class="duar-letter">U</span><h3>Understand</h3><p>Results on simulated signers did not hold on real people.</p></article>
           <article><span class="duar-letter">A</span><h3>Apply</h3><p>Re-tuned on real signers. It stays silent when unsure.</p></article>
           <article class="result"><span class="duar-letter">R</span><h3>Result</h3><p>Caught <strong>92.1%</strong> of signs on 5 new signers. <strong>0 of 1,200</strong> words typed wrong.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="case section-pad" id="arzi" aria-labelledby="arzi-title">
+      <div class="case__mast" data-reveal>
+        <p class="kicker">Door 07 · product, live rehearsal</p>
+        <h2 id="arzi-title">Arzi — the cursors do the paperwork</h2>
+        <p class="case__one">Say what you need in plain words; a team of visible agents fills a real RTI application while you watch — and nothing moves without your yes.</p>
+        <a class="text-link" href="https://arzi-01.vercel.app/" target="_blank" rel="noopener noreferrer">Open Arzi ↗</a>
+      </div>
+      <div class="case__grid">
+        <figure class="evidence" data-reveal>
+          <picture>
+            <source type="image/webp" srcset="./evidence/arzi-720.webp 720w, ./evidence/arzi-1440.webp 1440w" sizes="(max-width: 900px) 92vw, 54vw">
+            <img src="./evidence/arzi.jpg" alt="Arzi at the gate: the filled form reviewed, three agent cursors gathered at the yes button, waiting for the user's approval" width="1440" height="1000" loading="lazy">
+          </picture>
+          <figcaption class="mono">Real capture · arzi-01.vercel.app</figcaption>
+        </figure>
+        <div class="duar-strip" data-reveal>
+          <article><span class="duar-letter">D</span><h3>Discover</h3><p>Government forms defeat the people who need them most — the language, the portal, the fear of getting it wrong.</p></article>
+          <article><span class="duar-letter">U</span><h3>Understand</h3><p>Autofill you cannot watch is just another black box. Trust needs visible work — every keystroke, every doubt.</p></article>
+          <article><span class="duar-letter">A</span><h3>Apply</h3><p>Three agents type real keystrokes in plain sight. What they are unsure of, they ask — never guess. Everything halts at a gate for your yes.</p></article>
+          <article class="result"><span class="duar-letter">R</span><h3>Result</h3><p>v1 fills a complete RTI application end-to-end — confirmed fields, honest hesitation, a copyable legal document. The final filing stays human, as it should.</p></article>
         </div>
       </div>
     </section>
